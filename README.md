@@ -220,3 +220,5 @@ This evaluation builds on the official [LPWM repository](https://github.com/tald
 }
 ```
 
+*AI assistance was used for modifying the evaluation logging loop, generating Matplotlib plotting code, and formatting the report; all experiments, checkpoints, and visual/numerical verifications were run locally on the Sketchy test set.*
+
