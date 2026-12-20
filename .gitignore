@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Large model checkpoints, raw clips, and datasets
+*.pth
+*.pt
+*.hdf5
+*.h5
+*.zip
+*.tar.gz
+checkpoints/
+data/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
